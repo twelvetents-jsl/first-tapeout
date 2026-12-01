@@ -1,0 +1,374 @@
+{
+ "block": 77295895,
+ "targets": {
+  "not": {
+   "count": 414,
+   "par": 1,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 48,
+    "gates": 1
+   },
+   "nIn": 1,
+   "cols": [
+    "10"
+   ],
+   "gateHist": [
+    [
+     1,
+     108
+    ],
+    [
+     3,
+     304
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     80,
+     1
+    ]
+   ]
+  },
+  "and": {
+   "count": 58,
+   "par": 2,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 58,
+    "gates": 2
+   },
+   "nIn": 2,
+   "cols": [
+    "0001"
+   ],
+   "gateHist": [
+    [
+     2,
+     28
+    ],
+    [
+     4,
+     29
+    ],
+    [
+     34,
+     1
+    ]
+   ]
+  },
+  "or": {
+   "count": 40,
+   "par": 3,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 51,
+    "gates": 3
+   },
+   "nIn": 2,
+   "cols": [
+    "0111"
+   ],
+   "gateHist": [
+    [
+     3,
+     23
+    ],
+    [
+     5,
+     17
+    ]
+   ]
+  },
+  "xor": {
+   "count": 36,
+   "par": 4,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 53,
+    "gates": 4
+   },
+   "nIn": 2,
+   "cols": [
+    "0110"
+   ],
+   "gateHist": [
+    [
+     4,
+     26
+    ],
+    [
+     6,
+     10
+    ]
+   ]
+  },
+  "half": {
+   "count": 50,
+   "par": 5,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 63,
+    "gates": 5
+   },
+   "nIn": 2,
+   "cols": [
+    "0110",
+    "0001"
+   ],
+   "gateHist": [
+    [
+     5,
+     43
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     19,
+     1
+    ]
+   ]
+  },
+  "mux": {
+   "count": 44,
+   "par": 4,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 59,
+    "gates": 4
+   },
+   "nIn": 3,
+   "cols": [
+    "01010011"
+   ],
+   "gateHist": [
+    [
+     4,
+     34
+    ],
+    [
+     6,
+     10
+    ]
+   ]
+  },
+  "maj": {
+   "count": 62,
+   "par": 6,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 65,
+    "gates": 6
+   },
+   "nIn": 3,
+   "cols": [
+    "00010111"
+   ],
+   "gateHist": [
+    [
+     6,
+     37
+    ],
+    [
+     8,
+     23
+    ],
+    [
+     12,
+     2
+    ]
+   ]
+  },
+  "full": {
+   "count": 121,
+   "par": 9,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 399,
+    "gates": 9
+   },
+   "nIn": 3,
+   "cols": [
+    "01101001",
+    "00010111"
+   ],
+   "gateHist": [
+    [
+     9,
+     98
+    ],
+    [
+     12,
+     7
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     18,
+     1
+    ],
+    [
+     31,
+     1
+    ]
+   ]
+  },
+  "gray": {
+   "count": 1555,
+   "par": 13,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 73,
+    "gates": 13
+   },
+   "nIn": 4,
+   "cols": [
+    "0110011001100110",
+    "0011110000111100",
+    "0000111111110000",
+    "0000000011111111"
+   ],
+   "gateHist": [
+    [
+     13,
+     7
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     20,
+     1536
+    ],
+    [
+     24,
+     1
+    ],
+    [
+     70,
+     1
+    ]
+   ]
+  },
+  "parity": {
+   "count": 22,
+   "par": 12,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 427,
+    "gates": 12
+   },
+   "nIn": 4,
+   "cols": [
+    "0110100110010110"
+   ],
+   "gateHist": [
+    [
+     12,
+     2
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     19,
+     8
+    ]
+   ]
+  },
+  "nor": {
+   "count": 100,
+   "par": 4,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 52,
+    "gates": 4
+   },
+   "nIn": 2,
+   "cols": [
+    "1000"
+   ],
+   "gateHist": [
+    [
+     4,
+     21
+    ],
+    [
+     6,
+     79
+    ]
+   ]
+  },
+  "xnor": {
+   "count": 57,
+   "par": 5,
+   "rep": {
+    "proc": "0x87bfca3494aa228ff589ab9b642143a5e8c8f9a6",
+    "procNo": 323,
+    "procName": "FAB-Genisis",
+    "id": 62,
+    "gates": 5
+   },
+   "nIn": 2,
+   "cols": [
+    "1001"
+   ],
+   "gateHist": [
+    [
+     5,
+     31
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     19,
+     1
+    ]
+   ]
+  }
+ }
+}
