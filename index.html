@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Tapeout — learn logic, graded by X Layer</title>
+<meta name="description" content="A digital-logic course where every answer is checked by a real TapeOut circuit on X Layer. Build from NAND gates, see your gate count against the best on-chain design, and finish with a netlist ready to tape out.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="bench.css">
+</head>
+<body>
+<header class="masthead">
+  <img src="logo.png" alt="" onerror="this.remove()">
+  <div><h1>First Tapeout</h1><p>Learn digital logic by building circuits that X Layer grades — and finish with a design ready to tape out.</p></div>
+</header>
+<div class="page">
+  <aside class="nav">
+    <h2>Course</h2>
+    <ol id="levels"></ol>
+    <p id="progress" class="progress"></p>
+    <button id="share" class="ghost">Copy progress link for your teacher</button>
+    <p class="small">The link carries your passed designs. Whoever opens it sees every level re-graded live on X Layer — no account, no server.</p>
+  </aside>
+  <main>
+    <section id="review" class="review" hidden>
+      <h2>Submitted work, re-graded on X Layer</h2>
+      <table id="reviewtable"></table>
+    </section>
+    <section class="lesson">
+      <h2 id="title"></h2>
+      <p id="define"></p>
+      <p id="principle"></p>
+      <p id="task" class="task"></p>
+      <p id="refline" class="refline"></p>
+      <div id="freeconf" class="freeconf" hidden>
+        <label>Inputs <input id="freeins" value="a, b, c"></label>
+        <label>Outputs <input id="freeouts" value="out"></label>
+        <button id="freeapply">Set up</button>
+      </div>
+    </section>
+    <section class="board"><div id="diagram" class="diagram"></div><p class="small">Click a row of the truth table to send those inputs through your circuit — lit wires carry 1.</p></section>
+    <div class="bench">
+      <section class="editor">
+        <h3>Your gates <small>each line is one TAP-02 record: NAND of two earlier signals</small></h3>
+        <ol id="gates" class="gates"></ol>
+        <div class="row"><button id="add">+ NAND gate</button><button id="reset" class="ghost">Start over</button></div>
+        <h3>Outputs</h3>
+        <div id="outs" class="outs"></div>
+        <button id="hintbtn" class="ghost">Show a hint</button>
+        <ul id="hints" class="hints"></ul>
+      </section>
+      <section class="view">
+        <p id="count" class="count"></p>
+        <table id="table" class="truth"></table>
+        <div class="row"><button id="check" class="go">Check with X Layer</button><button id="export" class="ghost">Export netlist</button></div>
+        <div id="verdict"></div>
+        <div id="exportbox" class="exportbox" hidden>
+          <textarea id="exporthex" readonly></textarea>
+          <button id="exportbin">Download .bin</button>
+          <p id="exportcost" class="small"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+<script type="module" src="bench.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+[hidden] { display: none !important; }
+:root { --violet: #5b3cc4; --sun: #f7c52d; --lav: #f4f1fb; --ink: #22202e; --line: #e2dcf2; --ok: #237a4b; --bad: #b42a2a; --muted: #6d6884; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--lav); color: var(--ink); font: 15px/1.55 "Segoe UI", system-ui, sans-serif; }
+.masthead { display: flex; gap: 14px; align-items: center; padding: 16px 26px; background: var(--violet); color: #fff; }
+.masthead img { width: 50px; height: 50px; border-radius: 12px; background: #fff; }
+.masthead h1 { margin: 0; font-size: 27px; }
+.masthead p { margin: 2px 0 0; color: #e6defc; }
+.page { display: grid; grid-template-columns: 250px 1fr; gap: 20px; padding: 20px 26px 50px; max-width: 1500px; margin: 0 auto; }
+.nav h2 { margin: 0 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); }
+.nav ol { list-style: none; margin: 0; padding: 0; }
+.nav li { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-radius: 9px; cursor: pointer; }
+.nav li:hover { background: #ebe5fa; }
+.nav li.on { background: #fff; box-shadow: 0 1px 3px rgba(60, 40, 120, .12); font-weight: 600; }
+.nav li span { width: 22px; height: 22px; border-radius: 50%; background: var(--violet); color: #fff; font-size: 12px; display: grid; place-items: center; flex: none; }
+.nav li em { margin-left: auto; font-style: normal; color: #c99700; font-weight: 700; }
+.progress { color: var(--muted); font-size: 14px; }
+.small { font-size: 12.5px; color: var(--muted); }
+button { font: inherit; cursor: pointer; border-radius: 9px; border: 0; padding: 8px 13px; background: var(--violet); color: #fff; }
+button.ghost { background: #fff; color: var(--violet); border: 1px solid var(--line); }
+button.go { background: var(--sun); color: var(--ink); font-weight: 700; padding: 10px 18px; }
+button:disabled { opacity: .6; cursor: progress; }
+.lesson { background: #fff; border-radius: 14px; padding: 16px 20px; border: 1px solid var(--line); }
+.lesson h2 { margin: 0 0 6px; color: var(--violet); }
+.lesson p { margin: 6px 0; }
+.task { background: #fff8dc; padding: 8px 12px; border-radius: 8px; }
+.refline { font-size: 13.5px; color: var(--muted); }
+code { font: 12.5px ui-monospace, Consolas, monospace; background: #efeaf9; padding: 1px 4px; border-radius: 4px; }
+.freeconf { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.freeconf input { padding: 6px 8px; border: 1px solid var(--line); border-radius: 7px; }
+.bench { display: grid; grid-template-columns: minmax(330px, 2fr) 3fr; gap: 18px; margin-top: 16px; }
+.editor, .view { background: #fff; border-radius: 14px; padding: 14px 18px; border: 1px solid var(--line); }
+h3 { margin: 4px 0 8px; font-size: 15px; }
+h3 small { font-weight: 400; color: var(--muted); font-size: 12.5px; display: block; }
+.gates { margin: 0 0 10px; padding: 0; list-style: none; font: 14px ui-monospace, Consolas, monospace; }
+.gates li { display: flex; align-items: center; gap: 4px; padding: 5px 0; border-bottom: 1px dashed var(--line); }
+.gates li.empty { color: var(--muted); font-family: "Segoe UI", sans-serif; }
+.gname { display: inline-block; width: 30px; color: var(--violet); font-weight: 700; }
+.gates select, .outs select { font: 13px ui-monospace, Consolas, monospace; padding: 2px 4px; border: 1px solid var(--line); border-radius: 6px; }
+.del { margin-left: auto; background: none; color: var(--muted); padding: 2px 8px; }
+.outs { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; font: 14px ui-monospace, Consolas, monospace; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.hints { margin: 8px 0 0; padding-left: 18px; color: #5a4a00; }
+.board { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px 4px; }
+.board .small { margin: 4px 0 6px; }
+.diagram { background: #fcfbff; border: 1px solid var(--line); border-radius: 10px; padding: 6px; overflow-x: auto; }
+.diagram .w { fill: none; stroke-width: 2.4; }
+.diagram .w.cold { stroke: #b9b3cc; }
+.diagram .w.hot { stroke: #e0a400; }
+.diagram .gate path { fill: #fff; stroke: var(--violet); stroke-width: 2; }
+.diagram .gate circle { fill: #fff; stroke: var(--violet); stroke-width: 2; }
+.diagram .gate.hot path { fill: #fff4c7; }
+.diagram text { font: 13px "Segoe UI", sans-serif; text-anchor: middle; fill: var(--ink); }
+.diagram .pin circle { fill: #ece7fb; stroke: var(--violet); stroke-width: 1.5; }
+.diagram .pin.hot circle { fill: var(--sun); }
+.diagram .opin rect { fill: #ece7fb; stroke: var(--violet); }
+.diagram .opin.hot rect { fill: var(--sun); }
+.count { font-size: 14px; }
+.note { color: var(--muted); font-size: 12.5px; }
+.truth { border-collapse: collapse; font: 13px ui-monospace, Consolas, monospace; }
+.truth th { padding: 4px 9px; background: #f3effc; font-family: "Segoe UI", sans-serif; font-size: 12.5px; }
+.truth th small { display: block; font-weight: 400; color: var(--muted); }
+.truth td { padding: 3px 9px; text-align: center; border-bottom: 1px solid #f0ecf8; }
+.truth tr { cursor: pointer; }
+.truth tr.pick td { background: #fff4c7; }
+.truth tr.bad td { background: #fbe4e4; color: var(--bad); }
+.truth .you { font-weight: 700; color: var(--violet); }
+.truth .key { color: var(--ok); }
+.pass, .fail { margin-top: 10px; padding: 10px 12px; border-radius: 9px; }
+.pass { background: #e4f4ea; color: var(--ok); }
+.fail { background: #fbe4e4; color: var(--bad); }
+.exportbox textarea { width: 100%; min-height: 90px; font: 12.5px ui-monospace, Consolas, monospace; border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin-top: 10px; }
+.review { background: #fff; border: 2px solid var(--sun); border-radius: 14px; padding: 12px 18px; margin-bottom: 16px; }
+.review table { width: 100%; border-collapse: collapse; }
+.review td { padding: 5px 8px; border-bottom: 1px solid var(--line); }
+.review .ok { color: var(--ok); font-weight: 700; } .review .no { color: var(--bad); font-weight: 700; } .muted { color: var(--muted); }
+@media (max-width: 1000px) { .page { grid-template-columns: 1fr; } .bench { grid-template-columns: 1fr; } }
